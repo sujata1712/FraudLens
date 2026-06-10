@@ -77,7 +77,6 @@ FraudLens/
 │   └── roc_curve_comparison.png
 │
 ├── src/
-│   ├── __init__.py
 │   ├── preprocess.py
 │   └── train.py
 │
@@ -242,6 +241,12 @@ python src/train.py
 - Docker Containerization
 - Cloud Deployment (AWS / Azure)
 - Automated Fraud Alert System
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
