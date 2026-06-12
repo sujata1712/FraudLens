@@ -205,7 +205,7 @@ Interactive web application for real-time single-transaction fraud prediction.
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/FraudLens.git
+git clone https://github.com/sujata1712/FraudLens.git
 cd FraudLens
 uv sync
 ```
@@ -252,4 +252,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
-**Sujata Sinhababu**
+**[Sujata Sinhababu](https://github.com/sujata1712)** | [LinkedIn](https://www.linkedin.com/in/sujata-sinhababu-041705s/)
